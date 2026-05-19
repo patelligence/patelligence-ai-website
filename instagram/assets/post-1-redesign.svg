@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" font-family="DejaVu Sans, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0B1A"/>
+      <stop offset="0.55" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0A0B1A"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ds" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="22"/>
+      <feOffset dx="0" dy="18" result="off"/>
+      <feFlood flood-color="#000" flood-opacity="0.55"/>
+      <feComposite in2="off" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <circle cx="540" cy="780" r="520" fill="url(#glow)"/>
+
+  <!-- Wordmark -->
+  <text x="540" y="110" text-anchor="middle" font-size="30" font-weight="bold" fill="#FFFFFF" letter-spacing="8">CARDIFY</text>
+  <line x1="500" y1="128" x2="580" y2="128" stroke="#8B5CF6" stroke-width="2"/>
+
+  <!-- Version pill -->
+  <rect x="370" y="160" width="340" height="44" rx="22" fill="#34D399"/>
+  <text x="540" y="189" text-anchor="middle" font-size="16" font-weight="bold" fill="#0A0B1A" letter-spacing="4">VERSION 3.0  ·  LIVE NOW</text>
+
+  <!-- Headline -->
+  <text x="540" y="290" text-anchor="middle" font-size="76" font-weight="bold" fill="#FFFFFF">A fresh new</text>
+  <text x="540" y="376" text-anchor="middle" font-size="76" font-weight="bold" fill="url(#brand)">look.</text>
+  <text x="540" y="440" text-anchor="middle" font-size="22" fill="#C7C9DB">Same powerful cards. Redesigned for how</text>
+  <text x="540" y="472" text-anchor="middle" font-size="22" fill="#C7C9DB">you network in 2026.</text>
+
+  <!-- Phone -->
+  <g transform="translate(340, 520)" filter="url(#ds)">
+    <rect x="0" y="0" width="400" height="700" rx="48" fill="#15162B" stroke="#3A3B55" stroke-width="2"/>
+    <rect x="10" y="10" width="380" height="680" rx="40" fill="#0E0F1F"/>
+    <rect x="160" y="22" width="80" height="22" rx="11" fill="#000"/>
+
+    <!-- Card preview -->
+    <rect x="32" y="80" width="336" height="210" rx="22" fill="url(#brand)"/>
+    <text x="56" y="120" font-size="15" font-weight="bold" fill="#FFFFFF" opacity="0.85" letter-spacing="4">CARDIFY</text>
+    <text x="56" y="190" font-size="32" font-weight="bold" fill="#FFFFFF">Alex Rivera</text>
+    <text x="56" y="220" font-size="16" fill="#FFFFFF" opacity="0.9">Product Designer</text>
+    <text x="56" y="266" font-size="13" fill="#FFFFFF" opacity="0.85">alex@studio.co  ·  @alex.rv</text>
+    <rect x="284" y="200" width="60" height="60" rx="10" fill="#FFFFFF"/>
+    <g transform="translate(290,206)" fill="#0A0B1A">
+      <rect x="0" y="0" width="14" height="14"/>
+      <rect x="34" y="0" width="14" height="14"/>
+      <rect x="0" y="34" width="14" height="14"/>
+      <rect x="20" y="6" width="6" height="6"/>
+      <rect x="20" y="20" width="6" height="6"/>
+      <rect x="34" y="22" width="6" height="6"/>
+      <rect x="22" y="36" width="6" height="6"/>
+      <rect x="36" y="38" width="6" height="6"/>
+    </g>
+
+    <!-- Buttons -->
+    <rect x="32" y="316" width="158" height="58" rx="14" fill="#7C3AED"/>
+    <text x="111" y="352" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Share Card</text>
+    <rect x="210" y="316" width="158" height="58" rx="14" fill="#1F2040" stroke="#3A3B55"/>
+    <text x="289" y="352" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Edit</text>
+
+    <!-- Stats -->
+    <text x="32" y="420" font-size="12" font-weight="bold" fill="#8B8DA8" letter-spacing="3">THIS WEEK</text>
+    <line x1="32" y1="434" x2="368" y2="434" stroke="#2A2B45"/>
+    <text x="32" y="470" font-size="14" fill="#C7C9DB">Card views</text>
+    <text x="368" y="470" text-anchor="end" font-size="15" font-weight="bold" fill="#FFFFFF">248</text>
+    <text x="32" y="504" font-size="14" fill="#C7C9DB">Contacts saved</text>
+    <text x="368" y="504" text-anchor="end" font-size="15" font-weight="bold" fill="#FFFFFF">62</text>
+    <text x="32" y="538" font-size="14" fill="#C7C9DB">QR scans</text>
+    <text x="368" y="538" text-anchor="end" font-size="15" font-weight="bold" fill="#34D399">+38%</text>
+
+    <!-- Nav -->
+    <rect x="32" y="588" width="336" height="60" rx="30" fill="#1A1B33"/>
+    <circle cx="92" cy="618" r="18" fill="#7C3AED"/>
+    <circle cx="180" cy="618" r="6" fill="#5A5C7A"/>
+    <circle cx="250" cy="618" r="6" fill="#5A5C7A"/>
+    <circle cx="320" cy="618" r="6" fill="#5A5C7A"/>
+  </g>
+
+  <!-- Footer -->
+  <text x="540" y="1280" text-anchor="middle" font-size="20" fill="#C7C9DB">Update live on </text>
+  <text x="540" y="1310" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">cardifyme.app</text>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920" font-family="DejaVu Sans, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bgS2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0B1A"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="brandS2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <filter id="dsS2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="28"/>
+      <feOffset dx="0" dy="22" result="off"/>
+      <feFlood flood-color="#000" flood-opacity="0.6"/>
+      <feComposite in2="off" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bgS2)"/>
+
+  <!-- Top brand bar -->
+  <text x="80" y="180" font-size="26" font-weight="bold" fill="#FFFFFF" letter-spacing="8">CARDIFY</text>
+  <rect x="290" y="155" width="170" height="36" rx="18" fill="#34D399"/>
+  <text x="375" y="180" text-anchor="middle" font-size="14" font-weight="bold" fill="#0A0B1A" letter-spacing="3">JUST SHIPPED</text>
+
+  <!-- Headline -->
+  <text x="80" y="320" font-size="62" font-weight="bold" fill="#FFFFFF">A smarter way</text>
+  <text x="80" y="392" font-size="62" font-weight="bold" fill="#FFFFFF">to share who</text>
+  <text x="80" y="464" font-size="62" font-weight="bold" fill="url(#brandS2)">you are.</text>
+
+  <text x="80" y="538" font-size="24" fill="#C7C9DB">QR · NFC tap · link · Apple Wallet —</text>
+  <text x="80" y="570" font-size="24" fill="#C7C9DB">all from one redesigned share sheet.</text>
+
+  <!-- Phone mock -->
+  <g transform="translate(290, 660)" filter="url(#dsS2)">
+    <rect x="0" y="0" width="500" height="940" rx="58" fill="#15162B" stroke="#3A3B55" stroke-width="2"/>
+    <rect x="14" y="14" width="472" height="912" rx="46" fill="#0E0F1F"/>
+    <rect x="200" y="30" width="100" height="26" rx="13" fill="#000"/>
+
+    <!-- Header -->
+    <text x="48" y="120" font-size="14" font-weight="bold" fill="#8B8DA8" letter-spacing="3">SHARE YOUR CARD</text>
+    <text x="48" y="170" font-size="36" font-weight="bold" fill="#FFFFFF">Alex Rivera</text>
+    <text x="48" y="202" font-size="16" fill="#C7C9DB">Product Designer · Studio Co.</text>
+
+    <!-- QR -->
+    <rect x="100" y="240" width="300" height="300" rx="24" fill="#FFFFFF"/>
+    <g transform="translate(124,264)" fill="#0A0B1A">
+      <rect x="0" y="0" width="60" height="60"/>
+      <rect x="0" y="0" width="60" height="60" fill="#FFFFFF" transform="scale(0.66) translate(15 15)"/>
+      <rect x="12" y="12" width="36" height="36" fill="#0A0B1A"/>
+      <rect x="192" y="0" width="60" height="60"/>
+      <rect x="192" y="0" width="60" height="60" fill="#FFFFFF" transform="scale(0.66) translate(15 15)"/>
+      <rect x="204" y="12" width="36" height="36" fill="#0A0B1A"/>
+      <rect x="0" y="192" width="60" height="60"/>
+      <rect x="0" y="192" width="60" height="60" fill="#FFFFFF" transform="scale(0.66) translate(15 15)"/>
+      <rect x="12" y="204" width="36" height="36" fill="#0A0B1A"/>
+      <!-- random pattern -->
+      <g>
+        <rect x="80" y="0" width="14" height="14"/>
+        <rect x="110" y="0" width="14" height="14"/>
+        <rect x="140" y="14" width="14" height="14"/>
+        <rect x="80" y="32" width="14" height="14"/>
+        <rect x="120" y="32" width="14" height="14"/>
+        <rect x="160" y="32" width="14" height="14"/>
+        <rect x="80" y="64" width="14" height="14"/>
+        <rect x="110" y="64" width="14" height="14"/>
+        <rect x="140" y="80" width="14" height="14"/>
+        <rect x="170" y="80" width="14" height="14"/>
+        <rect x="80" y="100" width="14" height="14"/>
+        <rect x="120" y="100" width="14" height="14"/>
+        <rect x="160" y="100" width="14" height="14"/>
+        <rect x="80" y="130" width="14" height="14"/>
+        <rect x="110" y="130" width="14" height="14"/>
+        <rect x="140" y="148" width="14" height="14"/>
+        <rect x="80" y="170" width="14" height="14"/>
+        <rect x="180" y="170" width="14" height="14"/>
+        <rect x="80" y="200" width="14" height="14"/>
+        <rect x="120" y="200" width="14" height="14"/>
+        <rect x="170" y="200" width="14" height="14"/>
+        <rect x="100" y="230" width="14" height="14"/>
+        <rect x="140" y="230" width="14" height="14"/>
+        <rect x="180" y="230" width="14" height="14"/>
+      </g>
+    </g>
+    <!-- center logo on QR -->
+    <circle cx="250" cy="390" r="36" fill="#FFFFFF"/>
+    <circle cx="250" cy="390" r="28" fill="url(#brandS2)"/>
+    <text x="250" y="400" text-anchor="middle" font-size="22" font-weight="bold" fill="#FFFFFF">C</text>
+
+    <!-- Share options -->
+    <text x="48" y="600" font-size="14" font-weight="bold" fill="#8B8DA8" letter-spacing="3">OR SHARE VIA</text>
+    <!-- Row of share buttons -->
+    <g transform="translate(48, 620)">
+      <rect x="0" y="0" width="92" height="92" rx="22" fill="#1F2040"/>
+      <text x="46" y="58" text-anchor="middle" font-size="24" font-weight="bold" fill="#FFFFFF">NFC</text>
+      <text x="46" y="118" text-anchor="middle" font-size="12" fill="#C7C9DB">Tap</text>
+
+      <rect x="104" y="0" width="92" height="92" rx="22" fill="#1F2040"/>
+      <text x="150" y="58" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">Link</text>
+      <text x="150" y="118" text-anchor="middle" font-size="12" fill="#C7C9DB">Copy</text>
+
+      <rect x="208" y="0" width="92" height="92" rx="22" fill="#1F2040"/>
+      <text x="254" y="58" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">SMS</text>
+      <text x="254" y="118" text-anchor="middle" font-size="12" fill="#C7C9DB">Text</text>
+
+      <rect x="312" y="0" width="92" height="92" rx="22" fill="#1F2040"/>
+      <text x="358" y="58" text-anchor="middle" font-size="22" font-weight="bold" fill="#FFFFFF">@</text>
+      <text x="358" y="118" text-anchor="middle" font-size="12" fill="#C7C9DB">Email</text>
+    </g>
+
+    <!-- Primary CTA -->
+    <rect x="48" y="800" width="404" height="68" rx="18" fill="url(#brandS2)"/>
+    <text x="250" y="843" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Add to Apple Wallet</text>
+  </g>
+
+  <!-- Bottom CTA -->
+  <rect x="290" y="1780" width="500" height="80" rx="40" fill="#FFFFFF"/>
+  <text x="540" y="1830" text-anchor="middle" font-size="22" font-weight="bold" fill="#0A0B1A">Open Cardify  →</text>
+</svg>

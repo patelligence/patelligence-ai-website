@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920" font-family="DejaVu Sans, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bgS3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0B1A"/>
+      <stop offset="1" stop-color="#1B0C2E"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="tide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="dsS3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="22"/>
+      <feOffset dx="0" dy="18" result="off"/>
+      <feFlood flood-color="#000" flood-opacity="0.55"/>
+      <feComposite in2="off" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bgS3)"/>
+
+  <!-- Brand -->
+  <text x="540" y="200" text-anchor="middle" font-size="28" font-weight="bold" fill="#FFFFFF" letter-spacing="10">CARDIFY</text>
+  <line x1="500" y1="222" x2="580" y2="222" stroke="#8B5CF6" stroke-width="2"/>
+
+  <!-- Question -->
+  <text x="540" y="340" text-anchor="middle" font-size="48" font-weight="bold" fill="#FFFFFF">Which new theme is</text>
+  <text x="540" y="402" text-anchor="middle" font-size="48" font-weight="bold" fill="url(#aurora)">your favorite?</text>
+  <text x="540" y="456" text-anchor="middle" font-size="20" fill="#C7C9DB">Tap a side to vote. We'll feature the winner in-app.</text>
+
+  <!-- Card A (Aurora) -->
+  <g transform="translate(140, 540)" filter="url(#dsS3)">
+    <rect x="0" y="0" width="800" height="440" rx="36" fill="url(#aurora)"/>
+    <text x="50" y="74" font-size="20" font-weight="bold" fill="#FFFFFF" opacity="0.85" letter-spacing="5">CARDIFY · AURORA</text>
+    <text x="50" y="200" font-size="64" font-weight="bold" fill="#FFFFFF">Alex Rivera</text>
+    <text x="50" y="248" font-size="24" fill="#FFFFFF" opacity="0.9">Product Designer · Studio Co.</text>
+    <text x="50" y="320" font-size="20" fill="#FFFFFF" opacity="0.85">alex@studio.co  ·  @alex.rv</text>
+    <rect x="620" y="290" width="120" height="120" rx="16" fill="#FFFFFF"/>
+    <g transform="translate(632,302)" fill="#0A0B1A">
+      <rect x="0" y="0" width="26" height="26"/>
+      <rect x="70" y="0" width="26" height="26"/>
+      <rect x="0" y="70" width="26" height="26"/>
+      <rect x="36" y="8" width="12" height="12"/>
+      <rect x="40" y="40" width="12" height="12"/>
+      <rect x="70" y="36" width="12" height="12"/>
+      <rect x="34" y="74" width="12" height="12"/>
+      <rect x="72" y="74" width="12" height="12"/>
+    </g>
+  </g>
+  <!-- Label A -->
+  <rect x="140" y="1000" width="220" height="64" rx="32" fill="#FFFFFF"/>
+  <text x="250" y="1042" text-anchor="middle" font-size="24" font-weight="bold" fill="#0A0B1A">A · Aurora</text>
+
+  <!-- Card B (Tide) -->
+  <g transform="translate(140, 1110)" filter="url(#dsS3)">
+    <rect x="0" y="0" width="800" height="440" rx="36" fill="url(#tide)"/>
+    <text x="50" y="74" font-size="20" font-weight="bold" fill="#FFFFFF" opacity="0.85" letter-spacing="5">CARDIFY · TIDE</text>
+    <text x="50" y="200" font-size="64" font-weight="bold" fill="#FFFFFF">Alex Rivera</text>
+    <text x="50" y="248" font-size="24" fill="#FFFFFF" opacity="0.9">Product Designer · Studio Co.</text>
+    <text x="50" y="320" font-size="20" fill="#FFFFFF" opacity="0.85">alex@studio.co  ·  @alex.rv</text>
+    <rect x="620" y="290" width="120" height="120" rx="16" fill="#FFFFFF"/>
+    <g transform="translate(632,302)" fill="#0A0B1A">
+      <rect x="0" y="0" width="26" height="26"/>
+      <rect x="70" y="0" width="26" height="26"/>
+      <rect x="0" y="70" width="26" height="26"/>
+      <rect x="40" y="10" width="12" height="12"/>
+      <rect x="36" y="40" width="12" height="12"/>
+      <rect x="72" y="38" width="12" height="12"/>
+      <rect x="38" y="76" width="12" height="12"/>
+      <rect x="70" y="70" width="12" height="12"/>
+    </g>
+  </g>
+  <!-- Label B -->
+  <rect x="720" y="1570" width="220" height="64" rx="32" fill="#FFFFFF"/>
+  <text x="830" y="1612" text-anchor="middle" font-size="24" font-weight="bold" fill="#0A0B1A">B · Tide</text>
+
+  <!-- Footer -->
+  <text x="540" y="1740" text-anchor="middle" font-size="22" fill="#C7C9DB">12 new themes · all live in v3.0</text>
+  <rect x="290" y="1780" width="500" height="80" rx="40" fill="url(#aurora)"/>
+  <text x="540" y="1830" text-anchor="middle" font-size="22" font-weight="bold" fill="#FFFFFF">Try them on cardifyme.app</text>
+</svg>

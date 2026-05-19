@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" font-family="DejaVu Sans, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0B1A"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="brand3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1350" fill="url(#bg3)"/>
+
+  <!-- Top bar -->
+  <text x="80" y="120" font-size="16" font-weight="bold" fill="#FFFFFF" letter-spacing="6">CARDIFY  ·  CHANGELOG</text>
+  <text x="1000" y="120" text-anchor="end" font-size="16" font-weight="bold" fill="#8B5CF6" letter-spacing="3">1 / 5</text>
+
+  <!-- Headline -->
+  <text x="80" y="260" font-size="92" font-weight="bold" fill="#FFFFFF">What's new</text>
+  <text x="80" y="356" font-size="92" font-weight="bold" fill="url(#brand3)">in Cardify.</text>
+
+  <!-- Subhead -->
+  <text x="80" y="416" font-size="22" fill="#C7C9DB">Five upgrades shipping this week.</text>
+  <text x="80" y="446" font-size="22" fill="#C7C9DB">Swipe to see them all →</text>
+
+  <!-- Feature rows -->
+  <g transform="translate(80, 510)">
+
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="920" height="130" rx="20" fill="#15162B" stroke="#2A2B45"/>
+    <rect x="20" y="20" width="90" height="90" rx="20" fill="url(#brand3)"/>
+    <text x="65" y="80" text-anchor="middle" font-size="44" font-weight="bold" fill="#FFFFFF">01</text>
+    <text x="140" y="58" font-size="28" font-weight="bold" fill="#FFFFFF">Redesigned card editor</text>
+    <text x="140" y="92" font-size="18" fill="#C7C9DB">Drag-and-drop layout, live preview, smart guides.</text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="150" width="920" height="130" rx="20" fill="#15162B" stroke="#2A2B45"/>
+    <rect x="20" y="170" width="90" height="90" rx="20" fill="url(#brand3)"/>
+    <text x="65" y="230" text-anchor="middle" font-size="44" font-weight="bold" fill="#FFFFFF">02</text>
+    <text x="140" y="208" font-size="28" font-weight="bold" fill="#FFFFFF">12 new theme presets</text>
+    <text x="140" y="242" font-size="18" fill="#C7C9DB">Aurora, Coral, Tide, Meadow and more — one tap.</text>
+
+    <!-- Row 3 -->
+    <rect x="0" y="300" width="920" height="130" rx="20" fill="#15162B" stroke="#2A2B45"/>
+    <rect x="20" y="320" width="90" height="90" rx="20" fill="url(#brand3)"/>
+    <text x="65" y="380" text-anchor="middle" font-size="44" font-weight="bold" fill="#FFFFFF">03</text>
+    <text x="140" y="358" font-size="28" font-weight="bold" fill="#FFFFFF">Faster sharing</text>
+    <text x="140" y="392" font-size="18" fill="#C7C9DB">NFC tap, QR, link, Apple Wallet — in one sheet.</text>
+
+    <!-- Row 4 -->
+    <rect x="0" y="450" width="920" height="130" rx="20" fill="#15162B" stroke="#2A2B45"/>
+    <rect x="20" y="470" width="90" height="90" rx="20" fill="url(#brand3)"/>
+    <text x="65" y="530" text-anchor="middle" font-size="44" font-weight="bold" fill="#FFFFFF">04</text>
+    <text x="140" y="508" font-size="28" font-weight="bold" fill="#FFFFFF">Rebuilt analytics</text>
+    <text x="140" y="542" font-size="18" fill="#C7C9DB">See views, saves, scans and locations in real time.</text>
+
+    <!-- Row 5 -->
+    <rect x="0" y="600" width="920" height="130" rx="20" fill="#15162B" stroke="#2A2B45"/>
+    <rect x="20" y="620" width="90" height="90" rx="20" fill="url(#brand3)"/>
+    <text x="65" y="680" text-anchor="middle" font-size="44" font-weight="bold" fill="#FFFFFF">05</text>
+    <text x="140" y="658" font-size="28" font-weight="bold" fill="#FFFFFF">Multi-card profiles</text>
+    <text x="140" y="692" font-size="18" fill="#C7C9DB">One identity, separate cards for work, side, social.</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="540" y="1300" text-anchor="middle" font-size="22" fill="#C7C9DB">Read the full release notes on </text>
+  <text x="540" y="1330" text-anchor="middle" font-size="22" font-weight="bold" fill="#FFFFFF">cardifyme.app</text>
+</svg>
